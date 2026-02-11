@@ -114,7 +114,7 @@ def delete_task(task_id:int,db:Session=Depends(get_db), current_user: User = Dep
         raise HTTPException(status_code=404,detail='task not found')
     db.delete(delete_task)
     db.commit()
-    return {f'{task_id} udalit shud'}
+    return {"message": f"{task_id} udalit shud"}
     
     
 
